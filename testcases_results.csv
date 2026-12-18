@@ -1,0 +1,11 @@
+ID,Input,Expected,Tricky,S1,S2,S3,Result
+T01,Ez her roj nan,dixwim|bixwim,False,ji,û,didim,FAIL
+T02,Ez ji te hez,dikim|nakim,False,nakim,bikim,ji,PASS
+T03,Navê min,*NAME*,True,ê,ji,yê,CHECK BY HAND
+T04,Tu kesekî per,baş|mezin|jîr|xweş,True,û,dilê,ji,FAIL
+T05,Tu ji ku,yî|têyî|derê|hatî,False,derê,hatî,dizanî,PASS
+T06,Saet çend,e,True,roj,û,di,FAIL
+T07,Min duh sêvek,xwar|da|kirî|avêt|anî,True,da,avêt,bi,PASS
+T08,Ez bi kurdi,diaxivim|dinivîsim|dizanim,True,bi,re,hez,FAIL
+T09,,Ez|Tu|Ev|Min|Navê,True,Di,Li,Ji,FAIL
+T10,Ev pirtûk pir,baş|xweş|girîng|mezin,False,baş,bi,girîng,PASS
